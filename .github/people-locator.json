@@ -1,0 +1,11 @@
+[
+ {
+  "tag": "v1.1.2",
+  "name": "People Locator v1.1.2 — reliable call audio and camera switching",
+  "body": "Calls you can trust: voice and camera now work on both phones, even when the\nsignalling broker blinks.\n\n## Fixed\n- **Call audio** — voice reaches both phones through a TURN relay with queued\n  signalling; this was the bug that made calls connect without sound.\n- **Camera toggle** — the camera button reliably turns video on/off mid-call on\n  both sides; long-press sets the mode for future calls.\n- **Incoming call window** — shows the caller's photo; the camera preview only\n  appears for video calls, never for voice calls.\n- **Call UI** — mute indicator for the other side and the speaker's avatar over\n  the large video.\n\nLocation is always shown as approximate (± metres), never as an exact point.\n\n## Download\n- `PeopleLocator-v1.1.2.apk` — signed build, Android 7.0+, 117 KB (lean WebView shell).\n- Or use it in the browser, no install: https://people-locator.vercel.app\n\n**Full changelog:** https://github.com/lucsdevgg/people-locator/compare/v1.0.2...v1.1.2\n\n---\nResumo em português: chamadas mais confiáveis — áudio nos dois celulares mesmo\nquando o broker pisca, botão de câmera liga/desliga o vídeo sem falhar nos dois\nlados, e a janela de chamada recebida mostra a foto de quem liga (câmera só em\nchamada de vídeo).\n",
+  "expected_assets": [
+   "PeopleLocator-v1.1.2.apk"
+  ],
+  "mode": "full"
+ }
+]
