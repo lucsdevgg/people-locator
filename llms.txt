@@ -1,0 +1,7 @@
+# People Locator
+
+> Find each other: create a room code, share GPS position with people in the room, see each other on a map.
+
+- Site: https://people-locator.vercel.app
+- Source: https://github.com/lucsdevgg/people-locator
+- Privacy: https://people-locator.vercel.app/privacy.html
